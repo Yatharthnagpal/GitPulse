@@ -1,4 +1,4 @@
-# GitStreak — Precision GitHub Contribution Engine
+# GitStreak — Precision GitHub Contribution Engine 
 
 **Created & Developed by Yatharth Nagpal**
 
